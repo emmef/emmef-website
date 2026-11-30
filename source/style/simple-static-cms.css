@@ -29,6 +29,9 @@ a {
 
 p, .list-entry {
     break-inside: avoid;
+    hyphens: auto;
+    text-align: justify;
+    text-justify: newspaper;
 }
 
 header {
@@ -118,10 +121,11 @@ h2 {
 }
 
 h3 {
-    font-size: 105%;
+    font-size: 108%;
     margin-bottom: 0.12rem;
-    font-weight: bolder;
-    letter-spacing: 0.03em;
+    font-weight: normal;
+    font-style: italic;
+    /*letter-spacing: 0.03em;*/
 }
 
 h4, h5, h6 {
